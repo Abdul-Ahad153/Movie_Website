@@ -1,0 +1,31 @@
+{
+  "users_tested": 579,
+  "settings": {
+    "factors": 96,
+    "reg": 30.0,
+    "alpha": 5.0,
+    "cf_weight": 0.9
+  },
+  "results": {
+    "Most popular": {
+      "precision": 0.10759930915371331,
+      "recall": 0.09323734481670044,
+      "ndcg": 0.13865674348495602
+    },
+    "Content only": {
+      "precision": 0.0034542314335060447,
+      "recall": 0.0027384788576398492,
+      "ndcg": 0.0040616538097306
+    },
+    "Collaborative only": {
+      "precision": 0.19170984455958548,
+      "recall": 0.19341222545416173,
+      "ndcg": 0.2660399207585754
+    },
+    "Hybrid": {
+      "precision": 0.1920552677029361,
+      "recall": 0.1962006209905025,
+      "ndcg": 0.26708957682763496
+    }
+  }
+}
