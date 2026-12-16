@@ -1,0 +1,8 @@
+{
+  "name": "aa-movies",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/recommender.test.mjs"
+  }
+}
