@@ -1,0 +1,2478 @@
+[
+ {
+  "id": "evaru",
+  "title": "Evaru",
+  "year": 2019,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Thriller",
+   "Mystery",
+   "Crime"
+  ],
+  "description": "A corrupt police officer takes on the case of a woman accused of murder, and the truth keeps changing.",
+  "poster": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf8M2xfDuwSttMC1iRGY98gT_au0sxrTWGXAFkZOgwFET-iDiL",
+  "likes": 0
+ },
+ {
+  "id": "talaash",
+  "title": "Talaash",
+  "year": 2012,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Drama"
+  ],
+  "description": "A grieving police inspector investigates an actor's strange car accident in Mumbai.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/f/f3/Talaash_poster.jpg",
+  "likes": 0
+ },
+ {
+  "id": "hera-pheri",
+  "title": "Hera Pheri",
+  "year": 2000,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "description": "Three broke men get a wrong-number ransom call and decide to cash in.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDExMTBlZTYtZWMzYi00NmEwLWEzZGYtOTA1MDhmNTc0ODZkXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "enter-the-dragon",
+  "title": "Enter the Dragon",
+  "year": 1973,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "description": "A martial artist enters a tournament on a private island to expose a crime lord.",
+  "poster": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbIw0Rq6RqaBIQQO28g9l3a30AIaBZhiKvlW-HTXoP4AqjXZYH",
+  "likes": 10
+ },
+ {
+  "id": "dhoom-3",
+  "title": "Dhoom 3",
+  "year": 2013,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "description": "A circus performer robs the banks that ruined his father, with two cops on his trail.",
+  "poster": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQirqBG2kDkZ4umeNknko5I6qSCGsWqaXyJaWV7eSUxTC0fa1Ui",
+  "likes": 0
+ },
+ {
+  "id": "avatar-the-way-of-water",
+  "title": "Avatar: The Way of Water",
+  "year": 2022,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Adventure",
+   "Fantasy"
+  ],
+  "description": "Jake Sully's family hides among the ocean clans of Pandora when an old enemy returns.",
+  "poster": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmGggtpJ4TX3aN3PUaVWUgNODHespRPvKYAyhGUAZSqSOmPiEm",
+  "likes": 0
+ },
+ {
+  "id": "bhaag-milkha-bhaag",
+  "title": "Bhaag Milkha Bhaag",
+  "year": 2013,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Sports",
+   "Biography"
+  ],
+  "description": "The life of Milkha Singh, who survived Partition and became one of India's greatest runners.",
+  "poster": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSStzLSadT0RtpomzNB91w6e0LrFlM1ITg2HZDHZIV-xge_R9i6",
+  "likes": 0
+ },
+ {
+  "id": "m-s-dhoni-the-untold-story",
+  "title": "M.S. Dhoni: The Untold Story",
+  "year": 2016,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Sports",
+   "Biography"
+  ],
+  "description": "A ticket collector from Ranchi chases cricket and goes on to captain India.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZjAzZjZiMmQtMDZmOC00NjVmLTkyNTItOGI2Mzg4NTBhZTA1XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "avengers-endgame",
+  "title": "Avengers: Endgame",
+  "year": 2019,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "description": "The remaining Avengers try to undo the loss of half of all life.",
+  "poster": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA_-tL18_rj9zEcjN6n41NEaJm-kRNF9UeOtvksZ4z_OW6jRA9",
+  "likes": 0
+ },
+ {
+  "id": "the-karate-kid",
+  "title": "The Karate Kid",
+  "year": 2010,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Drama",
+   "Family"
+  ],
+  "description": "A boy who moves to Beijing learns kung fu from a quiet maintenance man.",
+  "poster": "https://contentserver.com.au/assets/652298_p7931736_v_v8_ae.jpg",
+  "likes": 1
+ },
+ {
+  "id": "life-of-pi",
+  "title": "Life of Pi",
+  "year": 2012,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Adventure",
+   "Drama"
+  ],
+  "description": "A young man survives a shipwreck and shares a lifeboat with a Bengal tiger.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTg2OTY2ODg5OF5BMl5BanBnXkFtZTcwODM5MTYxOA@@._V1_.jpg",
+  "likes": 18
+ },
+ {
+  "id": "the-conjuring",
+  "title": "The Conjuring",
+  "year": 2013,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "description": "Two paranormal investigators help a family terrorised in their farmhouse.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDViZWIxYjAtNGRkMC00ZjE5LThjZjQtZDc2NWRkYzE1MWE1XkEyXkFqcGdeQXVyNjI0MTA1MTM@._V1_.jpg",
+  "likes": 7
+ },
+ {
+  "id": "baahubali-the-beginning",
+  "title": "Baahubali: The Beginning",
+  "year": 2015,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Drama",
+   "Fantasy"
+  ],
+  "description": "A young man raised in a village discovers his link to the throne of Mahishmati.",
+  "poster": "https://c8.alamy.com/comp/2JE359T/prabhas-poster-baahubali-the-beginning-2015-2JE359T.jpg",
+  "likes": 0
+ },
+ {
+  "id": "remo",
+  "title": "Remo",
+  "year": 2016,
+  "type": "movie",
+  "language": "Tamil",
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "description": "An aspiring actor disguises himself as a nurse to win over a doctor.",
+  "poster": "https://fr.web.img6.acsta.net/pictures/16/10/03/15/09/189921.jpg",
+  "likes": 0
+ },
+ {
+  "id": "sholay",
+  "title": "Sholay",
+  "year": 1975,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "description": "Two small-time crooks are hired to catch the bandit Gabbar Singh.",
+  "poster": "https://t2.gstatic.com/licensed-image?q=tbn:ANd9GcRGuROe_0kSCaXK12Qm-aCXNSY5SwBB3r4HVslfwukaG9TV2FqKX_C1fMLcNhVUK_KU",
+  "likes": 0
+ },
+ {
+  "id": "the-pursuit-of-happyness",
+  "title": "The Pursuit of Happyness",
+  "year": 2006,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Biography"
+  ],
+  "description": "A homeless salesman fights for a better life for himself and his son.",
+  "poster": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQooth_X_lhvBd564u-huAb1DfBhmvZ8ngKSJd9v6i_bKf19sGw",
+  "likes": 27
+ },
+ {
+  "id": "jai-bhim",
+  "title": "Jai Bhim",
+  "year": 2021,
+  "type": "movie",
+  "language": "Tamil",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "description": "A lawyer takes on the police when a tribal man disappears from custody.",
+  "poster": "https://moviegalleri.net/wp-content/uploads/2021/07/Actor-Suriya-Jai-Bhim-Movie-First-Look-Poster-HD.jpg",
+  "likes": 0
+ },
+ {
+  "id": "the-batman",
+  "title": "The Batman",
+  "year": 2022,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Crime",
+   "Mystery"
+  ],
+  "description": "Batman hunts a killer who targets Gotham's elite and leaves riddles behind.",
+  "poster": "https://i.redd.it/jb5aaywg7sy71.jpg",
+  "likes": 0
+ },
+ {
+  "id": "3-idiots",
+  "title": "3 Idiots",
+  "year": 2009,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "description": "Two friends look for the college mate who taught them to think differently.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTkyOGVjMGEtNmQzZi00NzFlLTlhOWQtODYyMDc2ZGJmYzFhXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg",
+  "likes": 2
+ },
+ {
+  "id": "kabhi-khushi-kabhie-gham",
+  "title": "Kabhi Khushi Kabhie Gham",
+  "year": 2001,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Romance",
+   "Musical"
+  ],
+  "description": "A younger brother sets out to reunite his family years after it split over a marriage.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTQ5Nzc3NzAtMzZlMS00ZWJjLWIxMGMtNDU4ZTQ1NmNjMjc5XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "rowdy-rathore",
+  "title": "Rowdy Rathore",
+  "year": 2012,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Comedy"
+  ],
+  "description": "A thief finds out he looks exactly like a fearless police officer.",
+  "poster": "https://www.filmibeat.com/ph-big/2012/03/akshay-kumar-sonakshi-sinha_13310919390.jpg",
+  "likes": 0
+ },
+ {
+  "id": "agneepath",
+  "title": "Agneepath",
+  "year": 2012,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "description": "A man joins the Mumbai underworld to avenge his father's murder.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzI4Mzg3NTEtMDFhMy00ZTUxLWJiYTItYTM2NGU4MWVmMDAyXkEyXkFqcGdeQXVyNDkxMzY0Mjk@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "andhadhun",
+  "title": "Andhadhun",
+  "year": 2018,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Comedy"
+  ],
+  "description": "A pianist who pretends to be blind walks into a murder scene.",
+  "poster": "https://cdn.bollywoodmdb.com/fit-in/movies/largethumb/2018/mud-mud-ke-na-dekh/poster.jpg",
+  "likes": 0
+ },
+ {
+  "id": "rrr",
+  "title": "RRR",
+  "year": 2022,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "description": "Two revolutionaries become friends without knowing they are on opposite sides.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODUwNDNjYzctODUxNy00ZTA2LWIyYTEtMDc5Y2E5ZjBmNTMzXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "dhoom-2",
+  "title": "Dhoom 2",
+  "year": 2006,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Crime"
+  ],
+  "description": "A master thief steals priceless objects around the world while police set a trap.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Dhoom_2_%282006_film%29_poster.jpg",
+  "likes": 0
+ },
+ {
+  "id": "k-g-f-chapter-1",
+  "title": "K.G.F: Chapter 1",
+  "year": 2018,
+  "type": "movie",
+  "language": "Kannada",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "description": "A young man rises through the underworld and infiltrates a brutal gold mine.",
+  "poster": "https://wallpapercave.com/wp/wp4019377.jpg",
+  "likes": 0
+ },
+ {
+  "id": "pushpa-the-rise",
+  "title": "Pushpa: The Rise",
+  "year": 2021,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "description": "A labourer climbs to the top of a red sandalwood smuggling ring.",
+  "poster": "https://wallpaperaccess.com/full/5153364.jpg",
+  "likes": 0
+ },
+ {
+  "id": "srimanthudu",
+  "title": "Srimanthudu",
+  "year": 2015,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "description": "A wealthy heir adopts his father's village and takes on those who exploit it.",
+  "poster": "https://www.chitramala.in/wp-content/gallery/srimanthudu-movie-posters/Srimanthudu-Telugu-Movie-Latest-Poster.jpg",
+  "likes": 0
+ },
+ {
+  "id": "pokiri",
+  "title": "Pokiri",
+  "year": 2006,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "description": "A ruthless gun for hire works his way into a gang, but hides who he really is.",
+  "poster": "https://wallpapercave.com/wp/wp7517293.jpg",
+  "likes": 0
+ },
+ {
+  "id": "jersey",
+  "title": "Jersey",
+  "year": 2019,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Drama",
+   "Sports"
+  ],
+  "description": "A failed cricketer returns to the game at 36 to keep a promise to his son.",
+  "poster": "https://files.prokerala.com/movies/pics/800/movie-designs-102549.jpg",
+  "likes": 0
+ },
+ {
+  "id": "kai-po-che",
+  "title": "Kai Po Che",
+  "year": 2013,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Sports"
+  ],
+  "description": "Three friends in Ahmedabad open a cricket academy as their city is shaken by crisis.",
+  "poster": "https://media5.bollywoodhungama.in/wp-content/uploads/2016/03/74637321.jpg",
+  "likes": 0
+ },
+ {
+  "id": "raabta",
+  "title": "Raabta",
+  "year": 2017,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Romance",
+   "Drama",
+   "Fantasy"
+  ],
+  "description": "Two strangers in Budapest feel linked by a love from another lifetime.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjg1NWRmNTgtNmNhNi00ZjRiLWI5MjItYzZmODgwNGNiY2Y4XkEyXkFqcGdeQXVyMTA4NjE0NjEy._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "interstellar",
+  "title": "Interstellar",
+  "year": 2014,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Adventure",
+   "Drama"
+  ],
+  "description": "A pilot leaves his children to search for a new home for humanity.",
+  "poster": "https://e0.pxfuel.com/wallpapers/104/660/desktop-wallpaper-interstellar-interstellar-movie-poster-background-film-poster.jpg",
+  "likes": 45
+ },
+ {
+  "id": "star-wars-the-last-jedi",
+  "title": "Star Wars: The Last Jedi",
+  "year": 2017,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Action",
+   "Adventure"
+  ],
+  "description": "Rey seeks out Luke Skywalker while the Resistance runs out of time.",
+  "poster": "https://c4.wallpaperflare.com/wallpaper/144/450/423/star-wars-movies-star-wars-the-last-jedi-poster-wallpaper-preview.jpg",
+  "likes": 5
+ },
+ {
+  "id": "thor",
+  "title": "Thor",
+  "year": 2011,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "description": "An arrogant god is banished to Earth and must earn his power back.",
+  "poster": "https://www.themoviedb.org/t/p/original/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+  "likes": 15
+ },
+ {
+  "id": "athadu",
+  "title": "Athadu",
+  "year": 2005,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Drama"
+  ],
+  "description": "A hired killer on the run takes a dead man's identity and finds a family.",
+  "poster": "https://e1.pxfuel.com/desktop-wallpaper/404/148/desktop-wallpaper-athadu.jpg",
+  "likes": 0
+ },
+ {
+  "id": "x-men-apocalypse",
+  "title": "X-Men: Apocalypse",
+  "year": 2016,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "description": "The X-Men unite against the first and most powerful mutant.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjU1ODM1MzYxN15BMl5BanBnXkFtZTgwOTA4NDE2ODE@._V1_.jpg",
+  "likes": 6
+ },
+ {
+  "id": "baahubali-2-the-conclusion",
+  "title": "Baahubali 2: The Conclusion",
+  "year": 2017,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Drama",
+   "Fantasy"
+  ],
+  "description": "The story of who Baahubali was, why he was killed, and how his son takes revenge.",
+  "poster": "https://stat5.bollywoodhungama.in/wp-content/uploads/2017/03/Bahubali-2-The-Conclusion.jpg",
+  "likes": 0
+ },
+ {
+  "id": "iron-man",
+  "title": "Iron Man",
+  "year": 2008,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "description": "A captured weapons maker builds an armoured suit and becomes a hero.",
+  "poster": "https://wallpapercave.com/wp/wp3405076.jpg",
+  "likes": 55
+ },
+ {
+  "id": "the-incredible-hulk",
+  "title": "The Incredible Hulk",
+  "year": 2008,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "description": "A scientist searches for a cure while the army hunts the monster inside him.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTUyNzk3MjA1OF5BMl5BanBnXkFtZTcwMTE1Njg2MQ@@._V1_.jpg",
+  "likes": 8
+ },
+ {
+  "id": "pk",
+  "title": "PK",
+  "year": 2014,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Sci-Fi"
+  ],
+  "description": "A stranger with innocent questions makes people rethink what they believe.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/PK_poster.jpg",
+  "likes": 1
+ },
+ {
+  "id": "super-30",
+  "title": "Super 30",
+  "year": 2019,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Biography"
+  ],
+  "description": "A mathematician trains 30 poor students for India's toughest engineering exam.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTM4ODJlZmMtZGVmMS00ZDFjLWFkYzgtYjk3NDNhZDg3NjNlXkEyXkFqcGdeQXVyNzkxOTEyMjI@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "war",
+  "title": "War",
+  "year": 2019,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "description": "An agent is sent after his former mentor, who has gone rogue.",
+  "poster": "https://wallpapercave.com/wp/wp9737478.jpg",
+  "likes": 0
+ },
+ {
+  "id": "vikram-vedha",
+  "title": "Vikram Vedha",
+  "year": 2022,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "description": "A police officer hunts a gangster whose stories blur right and wrong.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTEyYjgzNmUtM2QyYi00MWMwLWExMDctZmY1NmZhNGY5MWNiXkEyXkFqcGdeQXVyOTcwMTQxMTM@._V1_UY1200_CR165,0,630,1200_AL_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "superman",
+  "title": "Superman",
+  "year": 1978,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "description": "The last son of Krypton grows up on Earth and becomes its protector.",
+  "poster": "https://i.pinimg.com/originals/ae/64/9a/ae649a33db8e4b37fb0db673d33b73db.jpg",
+  "likes": 33
+ },
+ {
+  "id": "sultan",
+  "title": "Sultan",
+  "year": 2016,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Sports",
+   "Action"
+  ],
+  "description": "A fallen wrestling champion returns to the ring to win back his self-respect.",
+  "poster": "https://static.toiimg.com/photo/61271391.cms",
+  "likes": 0
+ },
+ {
+  "id": "doctor-strange",
+  "title": "Doctor Strange",
+  "year": 2016,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "description": "A surgeon who loses the use of his hands learns the mystic arts.",
+  "poster": "https://i.pinimg.com/originals/91/13/79/911379ee2a1bc5388414ec692aea80d7.jpg",
+  "likes": 12
+ },
+ {
+  "id": "major",
+  "title": "Major",
+  "year": 2022,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Biography",
+   "Drama"
+  ],
+  "description": "The life of Major Sandeep Unnikrishnan, who died saving others in the 26/11 attacks.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWI2ODNjMDktZjcxNS00YThkLTljMDUtMGIyOTg3ZjY2MjlhXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "goodachari",
+  "title": "Goodachari",
+  "year": 2018,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "description": "A new intelligence agent goes on the run after being framed for murder.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGRkYzhmYTUtZWE1Yy00OGJjLTg5NTUtZGVhMmY4ZmM3NGE1XkEyXkFqcGdeQXVyNTgxODY5ODI@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "maharshi",
+  "title": "Maharshi",
+  "year": 2019,
+  "type": "movie",
+  "language": "Telugu",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "description": "A millionaire CEO returns home to help the friend who shaped his life.",
+  "poster": "https://moviegalleri.net/wp-content/uploads/2019/04/Mahesh-Babu-Maharshi-Movie-Ugadi-Wishes-Poster-HD.jpg",
+  "likes": 0
+ },
+ {
+  "id": "the-night-manager",
+  "title": "The Night Manager",
+  "year": 2023,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Drama"
+  ],
+  "description": "A hotel night manager goes undercover inside an arms dealer's inner circle.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjU2NDY0ZTktYTM2Zi00NzhlLWIzZGUtMWE0N2MzNGI2YTkxXkEyXkFqcGdeQXVyMTA3MTI2ODc5._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "farzi",
+  "title": "Farzi",
+  "year": 2023,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "description": "A struggling artist turns to printing the perfect fake currency.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNThlNGZjZDQtYzJjMi00MzM4LWFkNjctNDMwZmFjNWJkM2I4XkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "mirzapur",
+  "title": "Mirzapur",
+  "year": 2018,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Action",
+   "Thriller"
+  ],
+  "description": "Two brothers are pulled into the world of a crime lord who rules Mirzapur.",
+  "poster": "https://assets.gadgets360cdn.com/pricee/assets/product/202111/Mirzapur-250_1636462645.jpg",
+  "likes": 0
+ },
+ {
+  "id": "gullak",
+  "title": "Gullak",
+  "year": 2019,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Family"
+  ],
+  "description": "Small everyday stories of the Mishra family in a north Indian town.",
+  "poster": "https://assets.gadgets360cdn.com/pricee/assets/product/202203/Gullak-S3-poster_1647190566.jpg",
+  "likes": 0
+ },
+ {
+  "id": "scam-1992",
+  "title": "Scam 1992",
+  "year": 2020,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Biography",
+   "Crime",
+   "Drama"
+  ],
+  "description": "The rise and fall of stockbroker Harshad Mehta.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjgxZTMxNmQtZGFkZS00NDUyLTllMzYtOTE0ZjdlMjM1ZWU0XkEyXkFqcGdeQXVyMTAyMTE1MDA1._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "squid-game",
+  "title": "Squid Game",
+  "year": 2021,
+  "type": "series",
+  "language": "Korean",
+  "genres": [
+   "Thriller",
+   "Drama",
+   "Action"
+  ],
+  "description": "People deep in debt play children's games where losing means death.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWE3MDVkN2EtNjQ5MS00ZDQ4LTliNzYtMjc2YWMzMDEwMTA3XkEyXkFqcGdeQXVyMTEzMTI1Mjk3._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "money-heist",
+  "title": "Money Heist",
+  "year": 2017,
+  "type": "series",
+  "language": "Spanish",
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Drama"
+  ],
+  "description": "A mastermind called the Professor leads a crew into the Royal Mint of Spain.",
+  "poster": "https://www.themoviedb.org/t/p/original/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+  "likes": 0
+ },
+ {
+  "id": "the-family-man",
+  "title": "The Family Man",
+  "year": 2019,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Comedy"
+  ],
+  "description": "An intelligence officer juggles secret missions and a troubled home life.",
+  "poster": "https://e1.pxfuel.com/desktop-wallpaper/956/715/desktop-wallpaper-the-family-man-season-2-the-family-man-thumbnail.jpg",
+  "likes": 0
+ },
+ {
+  "id": "delhi-crime",
+  "title": "Delhi Crime",
+  "year": 2019,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "description": "Delhi Police track down the men behind a brutal crime that shook the country.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODg1MTYyZjYtMzJhZi00ZjI3LWI3MTItZTFhZDNhZmYwMjYwXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "prison-break",
+  "title": "Prison Break",
+  "year": 2005,
+  "type": "series",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "description": "An engineer gets himself jailed to break his innocent brother out.",
+  "poster": "https://wallpapercave.com/wp/wp3988788.jpg",
+  "likes": 0
+ },
+ {
+  "id": "fireflies-parth-aur-jugnu",
+  "title": "Fireflies: Parth Aur Jugnu",
+  "year": 2023,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Fantasy",
+   "Adventure",
+   "Family"
+  ],
+  "description": "A schoolboy finds a hidden world in the forest near his hill town.",
+  "poster": "https://static.toiimg.com/photo/msid-99938974/99938974.jpg?11914",
+  "likes": 0
+ },
+ {
+  "id": "asur",
+  "title": "Asur",
+  "year": 2020,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Thriller",
+   "Mystery"
+  ],
+  "description": "Forensic experts chase a serial killer who sees himself as a demon of myth.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWJiMDZmNTAtZDg5YS00NDgyLThkMzctYTczZjllNzU0YWY5XkEyXkFqcGdeQXVyMTAwMDI3ODEw._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "physics-wallah",
+  "title": "Physics Wallah",
+  "year": 2022,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Biography"
+  ],
+  "description": "A teacher builds an online classroom that students across India can afford.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTE2YmM2ZmQtNTZkNy00OTJlLTk0MzgtZjY2NzA0OGM4MTZiXkEyXkFqcGdeQXVyNTg4NzA4Mzk@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "criminal-justice",
+  "title": "Criminal Justice",
+  "year": 2019,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "description": "A cab driver wakes up next to a murder victim and remembers nothing.",
+  "poster": "https://www.themoviedb.org/t/p/original/7eF9QnauioOeQUoy2NNkizFvHUO.jpg",
+  "likes": 0
+ },
+ {
+  "id": "aarya",
+  "title": "Aarya",
+  "year": 2020,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "description": "After her husband is shot, a mother has to run the family's illegal business.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzY1NDE2MWQtNzJlOC00MGZiLTkxN2YtMTQ5YWVkMTA2MGU5XkEyXkFqcGdeQXVyMTE0MDk1NjA1._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "aspirants",
+  "title": "Aspirants",
+  "year": 2021,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Drama"
+  ],
+  "description": "Three friends prepare for the UPSC exam in Delhi's Old Rajinder Nagar.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWRkMjA0NjItMmViYS00MDQyLTgyMWYtOWFmOTA4NmU5MjRjXkEyXkFqcGdeQXVyNDY4NjAxNTc@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "kota-factory",
+  "title": "Kota Factory",
+  "year": 2019,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "description": "A student finds his way through the pressure of Kota's coaching classes.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGZiMjU2ZjUtZjQzNi00NzlkLWFhNTQtOGVjNTJmN2ExY2E2XkEyXkFqcGdeQXVyNDI3NjU1NzQ@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "panchayat",
+  "title": "Panchayat",
+  "year": 2020,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "description": "An engineering graduate takes a job as secretary of a remote village.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZDkxODJmNDktZDcxMy00MGJkLWI3NzEtNzVkYTdkZWI0ZmVkXkEyXkFqcGdeQXVyNDY4NjAxNTc@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "undekhi",
+  "title": "Undekhi",
+  "year": 2020,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "description": "A murder at a wedding is caught on camera, and a powerful family buries it.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDZhNDU0NjQtYzc4MS00Yjg2LWIzYmUtZjUzNTcyYmNmNjNkXkEyXkFqcGdeQXVyMTAyMTE1MDA1._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "rocket-boys",
+  "title": "Rocket Boys",
+  "year": 2022,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Biography"
+  ],
+  "description": "Homi Bhabha and Vikram Sarabhai shape India's nuclear and space programmes.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTViZTI3MDItYzJjNi00ZTE0LWI0MTctY2FlMzY3MGI2ZTAyXkEyXkFqcGdeQXVyNjc3MjQzNTI@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "special-ops",
+  "title": "Special OPS",
+  "year": 2020,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "description": "An intelligence officer spends years hunting one man behind several attacks.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDc3Zjc4NjAtMTI2MC00YmQwLTk3MmItZTZiNWM0YmNiNmNkXkEyXkFqcGdeQXVyNDAzNDk0MTQ@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "rudra-the-edge-of-darkness",
+  "title": "Rudra: The Edge of Darkness",
+  "year": 2022,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "description": "A brilliant but unstable detective takes on Mumbai's darkest cases.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWZkNDQ5NzAtOGViMy00Y2Q2LTlhZmEtY2RlN2EwZmRmNzcwXkEyXkFqcGdeQXVyOTI3MzI4MzA@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "hostages",
+  "title": "Hostages",
+  "year": 2019,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Drama"
+  ],
+  "description": "A surgeon is told to kill her patient or lose her family.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjMwMTViZDQtM2ZkOC00NjIzLTliYjAtZTFmNWRlMzQ0NzI2XkEyXkFqcGdeQXVyODk2ODI3MTU@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "flames",
+  "title": "Flames",
+  "year": 2018,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "description": "Teenage friends fall in love in a Delhi tuition class.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzM5ZjllNDYtMjRlYS00ODkzLWJiNTMtMTEyNzA0OGRjMzAzXkEyXkFqcGdeQXVyMTExMTIzMTA5._V1_UY1200_CR90,0,630,1200_AL_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "aranyak",
+  "title": "Aranyak",
+  "year": 2021,
+  "type": "series",
+  "language": "Hindi",
+  "genres": [
+   "Crime",
+   "Mystery",
+   "Thriller"
+  ],
+  "description": "Two police officers investigate a murder in a hill town with an old legend.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjM1ZTVhY2UtY2QxNS00YWZhLThkYmUtNmM5MTdkNDI2NDk2XkEyXkFqcGdeQXVyMTEzMTI1Mjk3._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "attack-on-titan",
+  "title": "Attack on Titan",
+  "year": 2013,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Drama",
+   "Fantasy"
+  ],
+  "description": "Humanity lives behind walls until giant man-eating Titans break through.",
+  "poster": "https://wallpapercave.com/wp/wp8326482.jpg",
+  "likes": 0
+ },
+ {
+  "id": "hyouka",
+  "title": "Hyouka",
+  "year": 2012,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Mystery",
+   "Romance"
+  ],
+  "description": "A boy who avoids effort keeps getting drawn into small mysteries at school.",
+  "poster": "https://picfiles.alphacoders.com/424/thumb-424838.jpg",
+  "likes": 0
+ },
+ {
+  "id": "death-note",
+  "title": "Death Note",
+  "year": 2006,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Crime"
+  ],
+  "description": "A student finds a notebook that kills anyone whose name is written in it.",
+  "poster": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7y1FQJWRv2I6YkjTZWRKhP_b391XQYKu14V7vV2vWmQ5NFeD",
+  "likes": 0
+ },
+ {
+  "id": "naruto",
+  "title": "Naruto",
+  "year": 2002,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "A lonely young ninja dreams of becoming the leader of his village.",
+  "poster": "https://wallpapercave.com/wp/wp8840621.jpg",
+  "likes": 0
+ },
+ {
+  "id": "cowboy-bebop",
+  "title": "Cowboy Bebop",
+  "year": 1998,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "description": "A crew of bounty hunters drifts through space, chased by their pasts.",
+  "poster": "https://picfiles.alphacoders.com/431/thumb-431651.jpg",
+  "likes": 0
+ },
+ {
+  "id": "one-piece",
+  "title": "One Piece",
+  "year": 1999,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy"
+  ],
+  "description": "A boy with a rubber body sets sail to become king of the pirates.",
+  "poster": "https://m.media-amazon.com/images/I/916dloUBWmL._AC_UF1000,1000_QL80_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "dragon-ball-z",
+  "title": "Dragon Ball Z",
+  "year": 1989,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Goku and his friends defend Earth against ever stronger enemies.",
+  "poster": "https://rukminim2.flixcart.com/image/850/1000/xif0q/poster/x/m/k/medium-goku-dragon-ball-z-hd-matte-finish-poster-gebutcte4217-original-imaghe3y8wuhjzgk.jpeg?q=90",
+  "likes": 0
+ },
+ {
+  "id": "monster",
+  "title": "Monster",
+  "year": 2004,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Drama"
+  ],
+  "description": "A surgeon hunts the killer whose life he once saved as a child.",
+  "poster": "https://picfiles.alphacoders.com/355/thumb-355715.jpg",
+  "likes": 0
+ },
+ {
+  "id": "black-butler",
+  "title": "Black Butler",
+  "year": 2008,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Fantasy"
+  ],
+  "description": "A young earl solves crimes for the Queen with a demon as his butler.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzE3MmQ4ZjEtYmQxNC00MWJmLWJkMGItYWQwNTk2ZmJlZTgxXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "one-punch-man",
+  "title": "One Punch Man",
+  "year": 2015,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Comedy"
+  ],
+  "description": "A hero who wins every fight with one punch is bored of winning.",
+  "poster": "https://e1.pxfuel.com/desktop-wallpaper/673/69/desktop-wallpaper-one-punch-man-poster.jpg",
+  "likes": 0
+ },
+ {
+  "id": "gintama",
+  "title": "Gintama",
+  "year": 2006,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Comedy",
+   "Action",
+   "Sci-Fi"
+  ],
+  "description": "A lazy samurai takes odd jobs in an Edo ruled by aliens.",
+  "poster": "https://m.media-amazon.com/images/I/81GfsGOlNAS._AC_UF1000,1000_QL80_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "death-parade",
+  "title": "Death Parade",
+  "year": 2015,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Drama",
+   "Mystery",
+   "Thriller"
+  ],
+  "description": "In a mysterious bar, the dead play games that decide what happens to their souls.",
+  "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/Deathparadevisual.jpg",
+  "likes": 0
+ },
+ {
+  "id": "violet-evergarden",
+  "title": "Violet Evergarden",
+  "year": 2018,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Drama",
+   "Fantasy"
+  ],
+  "description": "A former child soldier writes letters for others to learn what love means.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmUzMThjOTItZGY4ZS00ODcwLTliNTMtYjVkM2JmY2QxNmRhXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "kakegurui",
+  "title": "Kakegurui",
+  "year": 2017,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Mystery"
+  ],
+  "description": "A new student shakes up a school where gambling decides your rank.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmRhZDI4ODItYTAzMC00NWQ1LTk1MTctZWYyMDY3ZTU3NWFiXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "parasyte",
+  "title": "Parasyte",
+  "year": 2014,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Horror",
+   "Sci-Fi",
+   "Action"
+  ],
+  "description": "A teenager shares his body with an alien parasite that took over his hand.",
+  "poster": "https://picfiles.alphacoders.com/230/thumb-230577.jpg",
+  "likes": 0
+ },
+ {
+  "id": "a-silent-voice",
+  "title": "A Silent Voice",
+  "year": 2016,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "description": "A former bully tries to make things right with the deaf girl he tormented.",
+  "poster": "https://blacknerdproblems.com/wp-content/uploads/2021/05/A-Silent-Voice-e1622441591313.jpg",
+  "likes": 0
+ },
+ {
+  "id": "bleach",
+  "title": "Bleach",
+  "year": 2004,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "description": "A teenager who sees ghosts takes on the duties of a Soul Reaper.",
+  "poster": "https://e1.pxfuel.com/desktop-wallpaper/952/137/desktop-wallpaper-bleach-tv-show-poster-bleach-poster-thumbnail.jpg",
+  "likes": 0
+ },
+ {
+  "id": "tokyo-revengers",
+  "title": "Tokyo Revengers",
+  "year": 2021,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Drama",
+   "Sci-Fi"
+  ],
+  "description": "A man travels back to his school days to save the girl he loved from a gang.",
+  "poster": "https://m.media-amazon.com/images/I/81OATya245L._AC_UF1000,1000_QL80_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "86",
+  "title": "86",
+  "year": 2021,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Drama",
+   "Sci-Fi"
+  ],
+  "description": "A commander learns that her country's unmanned war machines have human pilots.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTA5NGVkMzYtODAzYi00YWQyLThhYzctZTQxNTM1NDY2YjU0XkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_FMjpg_UX1000_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "fire-force",
+  "title": "Fire Force",
+  "year": 2019,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Fantasy"
+  ],
+  "description": "Special firefighters battle people who turn into living infernos.",
+  "poster": "https://m.media-amazon.com/images/M/MV5BY2IyMDA0NGEtZjIyOS00NjU0LThlOTctODA0OTZmMDU2ZTMxXkEyXkFqcGdeQXVyMzgxODM4NjM@._V1_.jpg",
+  "likes": 0
+ },
+ {
+  "id": "knights-of-sidonia",
+  "title": "Knights of Sidonia",
+  "year": 2014,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "description": "A pilot defends one of the last ships carrying humanity from shape-shifting aliens.",
+  "poster": "https://e1.pxfuel.com/desktop-wallpaper/996/107/desktop-wallpaper-knights-of-sidonia-anime-hq-knights-of-sidonia-knight-anime.jpg",
+  "likes": 0
+ },
+ {
+  "id": "terror-in-resonance",
+  "title": "Terror in Resonance",
+  "year": 2014,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Mystery",
+   "Thriller",
+   "Drama"
+  ],
+  "description": "Two teenagers threaten Tokyo with bombs and challenge the police with riddles.",
+  "poster": "https://www.themoviedb.org/t/p/original/izO9dgFguMrKYHgQXUHgoF2EuhW.jpg",
+  "likes": 0
+ },
+ {
+  "id": "one-outs",
+  "title": "One Outs",
+  "year": 2008,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Sports",
+   "Thriller"
+  ],
+  "description": "A gambler turns baseball into a high-stakes mind game.",
+  "poster": "https://wallpapercave.com/wp/wp4489566.jpg",
+  "likes": 0
+ },
+ {
+  "id": "fullmetal-alchemist",
+  "title": "Fullmetal Alchemist",
+  "year": 2003,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "description": "Two brothers search for a stone that could restore their bodies.",
+  "poster": "https://picfiles.alphacoders.com/367/thumb-367696.jpg",
+  "likes": 0
+ },
+ {
+  "id": "assassination-classroom",
+  "title": "Assassination Classroom",
+  "year": 2015,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Comedy",
+   "Action"
+  ],
+  "description": "A class of misfits must kill their teacher, who is also the best they ever had.",
+  "poster": "https://i.pinimg.com/736x/c0/3f/c5/c03fc500c8225acc31da4167fa4a98e4.jpg",
+  "likes": 0
+ },
+ {
+  "id": "your-lie-in-april",
+  "title": "Your Lie in April",
+  "year": 2014,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "description": "A pianist who can no longer hear his own music meets a free-spirited violinist.",
+  "poster": "https://picfiles.alphacoders.com/228/thumb-228834.jpg",
+  "likes": 0
+ },
+ {
+  "id": "trigun",
+  "title": "Trigun",
+  "year": 1998,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Sci-Fi",
+   "Comedy"
+  ],
+  "description": "A wanted gunman with a huge bounty turns out to be a gentle pacifist.",
+  "poster": "https://w0.peakpx.com/wallpaper/722/846/HD-wallpaper-trigun-anime-vash.jpg",
+  "likes": 0
+ },
+ {
+  "id": "sword-art-online",
+  "title": "Sword Art Online",
+  "year": 2012,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "description": "Players are trapped in a game where dying means dying for real.",
+  "poster": "https://picfiles.alphacoders.com/418/thumb-418401.jpg",
+  "likes": 0
+ },
+ {
+  "id": "black-clover",
+  "title": "Black Clover",
+  "year": 2017,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Fantasy"
+  ],
+  "description": "A boy with no magic aims to become the Wizard King.",
+  "poster": "https://w0.peakpx.com/wallpaper/248/746/HD-wallpaper-black-clover-novo-arco.jpg",
+  "likes": 0
+ },
+ {
+  "id": "baccano",
+  "title": "Baccano!",
+  "year": 2007,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Crime",
+   "Fantasy"
+  ],
+  "description": "Gangsters, thieves and immortals collide on a train in 1930s America.",
+  "poster": "https://picfiles.alphacoders.com/430/thumb-430823.jpg",
+  "likes": 0
+ },
+ {
+  "id": "cyberpunk-edgerunners",
+  "title": "Cyberpunk: Edgerunners",
+  "year": 2022,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "description": "A street kid becomes a mercenary in a city obsessed with body implants.",
+  "poster": "https://cdn-l-cyberpunk.cdprojektred.com/edgerunners/Cyberpunk-Edgerunners-S1-Poster-en.jpg",
+  "likes": 0
+ },
+ {
+  "id": "hunter-x-hunter",
+  "title": "Hunter x Hunter",
+  "year": 2011,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "description": "A boy becomes a Hunter to find the father who left him.",
+  "poster": "https://i.pinimg.com/736x/d0/cd/2c/d0cd2c187f3c1c8748bd96631c1e5d00.jpg",
+  "likes": 0
+ },
+ {
+  "id": "my-hero-academia",
+  "title": "My Hero Academia",
+  "year": 2016,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Comedy"
+  ],
+  "description": "A boy born without powers earns a place at a school for heroes.",
+  "poster": "https://e0.pxfuel.com/wallpapers/165/691/desktop-wallpaper-my-hero-academia-in-2021-manga-coloring-book-my-hero-academia-coloring-books-my-hero-academia-logo.jpg",
+  "likes": 0
+ },
+ {
+  "id": "code-geass",
+  "title": "Code Geass",
+  "year": 2006,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Action",
+   "Drama",
+   "Sci-Fi"
+  ],
+  "description": "An exiled prince gains the power to command anyone and leads a rebellion.",
+  "poster": "https://m.media-amazon.com/images/I/71lfpyqBZJL.jpg",
+  "likes": 0
+ },
+ {
+  "id": "psycho-pass",
+  "title": "Psycho-Pass",
+  "year": 2012,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Crime",
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "description": "Police hunt people whom a computer system predicts will commit crimes.",
+  "poster": "https://picfiles.alphacoders.com/340/thumb-340021.jpg",
+  "likes": 0
+ },
+ {
+  "id": "charlotte",
+  "title": "Charlotte",
+  "year": 2015,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Drama",
+   "Fantasy",
+   "Comedy"
+  ],
+  "description": "Teenagers with flawed special powers try to protect others like them.",
+  "poster": "https://picfiles.alphacoders.com/239/thumb-239344.jpg",
+  "likes": 0
+ },
+ {
+  "id": "forrest-gump",
+  "title": "Forrest Gump",
+  "year": 1994,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Romance",
+   "Comedy"
+  ],
+  "description": "A kind man with a low IQ wanders through decades of American history.",
+  "poster": "",
+  "likes": 249
+ },
+ {
+  "id": "the-shawshank-redemption",
+  "title": "The Shawshank Redemption",
+  "year": 1994,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "description": "A banker jailed for murder holds on to hope for nearly twenty years.",
+  "poster": "",
+  "likes": 274
+ },
+ {
+  "id": "pulp-fiction",
+  "title": "Pulp Fiction",
+  "year": 1994,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "description": "The lives of hitmen, a boxer and a gangster's wife cross in Los Angeles.",
+  "poster": "",
+  "likes": 244
+ },
+ {
+  "id": "the-silence-of-the-lambs",
+  "title": "The Silence of the Lambs",
+  "year": 1991,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Horror",
+   "Thriller"
+  ],
+  "description": "An FBI trainee asks an imprisoned killer to help catch another one.",
+  "poster": "",
+  "likes": 225
+ },
+ {
+  "id": "the-matrix",
+  "title": "The Matrix",
+  "year": 1999,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Action",
+   "Thriller"
+  ],
+  "description": "A hacker learns that the world he knows is a simulation.",
+  "poster": "",
+  "likes": 222
+ },
+ {
+  "id": "jurassic-park",
+  "title": "Jurassic Park",
+  "year": 1993,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Adventure",
+   "Action"
+  ],
+  "description": "Cloned dinosaurs escape in a theme park before it opens.",
+  "poster": "",
+  "likes": 145
+ },
+ {
+  "id": "terminator-2-judgment-day",
+  "title": "Terminator 2: Judgment Day",
+  "year": 1991,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Action"
+  ],
+  "description": "A reprogrammed cyborg protects the boy who will one day lead the resistance.",
+  "poster": "",
+  "likes": 150
+ },
+ {
+  "id": "schindler-s-list",
+  "title": "Schindler's List",
+  "year": 1993,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "War",
+   "Biography"
+  ],
+  "description": "A businessman saves more than a thousand Jews during the Holocaust.",
+  "poster": "",
+  "likes": 175
+ },
+ {
+  "id": "fight-club",
+  "title": "Fight Club",
+  "year": 1999,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Thriller",
+   "Crime"
+  ],
+  "description": "An insomniac and a soap salesman start an underground fight club.",
+  "poster": "",
+  "likes": 179
+ },
+ {
+  "id": "toy-story",
+  "title": "Toy Story",
+  "year": 1995,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy",
+   "Adventure"
+  ],
+  "description": "A toy cowboy feels threatened when a flashy space ranger arrives.",
+  "poster": "",
+  "likes": 147
+ },
+ {
+  "id": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+  "title": "The Lord of the Rings: The Fellowship of the Ring",
+  "year": 2001,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Adventure",
+   "Fantasy",
+   "Action"
+  ],
+  "description": "A hobbit sets out with eight companions to destroy a powerful ring.",
+  "poster": "",
+  "likes": 146
+ },
+ {
+  "id": "the-godfather",
+  "title": "The Godfather",
+  "year": 1972,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "description": "A mafia boss's youngest son is pulled into the family business.",
+  "poster": "",
+  "likes": 158
+ },
+ {
+  "id": "se7en",
+  "title": "Se7en",
+  "year": 1995,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Mystery",
+   "Thriller"
+  ],
+  "description": "Two detectives track a killer who bases his murders on the seven deadly sins.",
+  "poster": "",
+  "likes": 140
+ },
+ {
+  "id": "the-sixth-sense",
+  "title": "The Sixth Sense",
+  "year": 1999,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Mystery"
+  ],
+  "description": "A psychologist helps a boy who says he sees dead people.",
+  "poster": "",
+  "likes": 125
+ },
+ {
+  "id": "the-lion-king",
+  "title": "The Lion King",
+  "year": 1994,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Family",
+   "Musical",
+   "Adventure"
+  ],
+  "description": "A young lion must face his past to take his place as king.",
+  "poster": "",
+  "likes": 115
+ },
+ {
+  "id": "back-to-the-future",
+  "title": "Back to the Future",
+  "year": 1985,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Comedy",
+   "Adventure"
+  ],
+  "description": "A teenager goes back to 1955 and has to make sure his parents fall in love.",
+  "poster": "",
+  "likes": 121
+ },
+ {
+  "id": "shrek",
+  "title": "Shrek",
+  "year": 2001,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family",
+   "Fantasy"
+  ],
+  "description": "A grumpy ogre rescues a princess to get his swamp back.",
+  "poster": "",
+  "likes": 114
+ },
+ {
+  "id": "gladiator",
+  "title": "Gladiator",
+  "year": 2000,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Drama",
+   "Adventure"
+  ],
+  "description": "A betrayed Roman general fights his way back as a gladiator.",
+  "poster": "",
+  "likes": 117
+ },
+ {
+  "id": "memento",
+  "title": "Memento",
+  "year": 2000,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "description": "A man who cannot form new memories searches for his wife's killer.",
+  "poster": "",
+  "likes": 122
+ },
+ {
+  "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+  "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+  "year": 2003,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Fantasy",
+   "Comedy"
+  ],
+  "description": "A blacksmith teams up with Captain Jack Sparrow to save the woman he loves.",
+  "poster": "",
+  "likes": 89
+ },
+ {
+  "id": "the-dark-knight",
+  "title": "The Dark Knight",
+  "year": 2008,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "description": "Batman faces the Joker, who wants to bring Gotham into chaos.",
+  "poster": "",
+  "likes": 112
+ },
+ {
+  "id": "alien",
+  "title": "Alien",
+  "year": 1979,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Horror",
+   "Sci-Fi"
+  ],
+  "description": "The crew of a cargo ship is hunted by a deadly creature.",
+  "poster": "",
+  "likes": 110
+ },
+ {
+  "id": "die-hard",
+  "title": "Die Hard",
+  "year": 1988,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Crime"
+  ],
+  "description": "A New York cop takes on thieves holding a skyscraper hostage.",
+  "poster": "",
+  "likes": 99
+ },
+ {
+  "id": "inception",
+  "title": "Inception",
+  "year": 2010,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Action",
+   "Thriller"
+  ],
+  "description": "A thief who steals secrets from dreams is asked to plant an idea instead.",
+  "poster": "",
+  "likes": 107
+ },
+ {
+  "id": "groundhog-day",
+  "title": "Groundhog Day",
+  "year": 1993,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Comedy",
+   "Fantasy",
+   "Romance"
+  ],
+  "description": "A cynical weatherman relives the same day again and again.",
+  "poster": "",
+  "likes": 97
+ },
+ {
+  "id": "finding-nemo",
+  "title": "Finding Nemo",
+  "year": 2003,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Comedy"
+  ],
+  "description": "A nervous clownfish crosses the ocean to find his son.",
+  "poster": "",
+  "likes": 95
+ },
+ {
+  "id": "good-will-hunting",
+  "title": "Good Will Hunting",
+  "year": 1997,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "description": "A janitor with a gift for maths gets help from a therapist.",
+  "poster": "",
+  "likes": 103
+ },
+ {
+  "id": "titanic",
+  "title": "Titanic",
+  "year": 1997,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "description": "Two passengers from different worlds fall in love aboard the Titanic.",
+  "poster": "",
+  "likes": 63
+ },
+ {
+  "id": "leon-the-professional",
+  "title": "Leon: The Professional",
+  "year": 1994,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Action",
+   "Thriller"
+  ],
+  "description": "A hitman takes in a 12-year-old girl after her family is killed.",
+  "poster": "",
+  "likes": 91
+ },
+ {
+  "id": "monsters-inc",
+  "title": "Monsters, Inc.",
+  "year": 2001,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Family",
+   "Comedy"
+  ],
+  "description": "Two monsters try to return a little girl who wandered into their world.",
+  "poster": "",
+  "likes": 87
+ },
+ {
+  "id": "eternal-sunshine-of-the-spotless-mind",
+  "title": "Eternal Sunshine of the Spotless Mind",
+  "year": 2004,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Romance",
+   "Drama",
+   "Sci-Fi"
+  ],
+  "description": "A couple have their memories of each other erased.",
+  "poster": "",
+  "likes": 105
+ },
+ {
+  "id": "kill-bill-vol-1",
+  "title": "Kill Bill: Vol. 1",
+  "year": 2003,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Crime",
+   "Thriller"
+  ],
+  "description": "A former assassin wakes from a coma and goes after those who betrayed her.",
+  "poster": "",
+  "likes": 88
+ },
+ {
+  "id": "goodfellas",
+  "title": "Goodfellas",
+  "year": 1990,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Biography"
+  ],
+  "description": "A young man rises through the mob and sees it fall apart.",
+  "poster": "",
+  "likes": 103
+ },
+ {
+  "id": "the-incredibles",
+  "title": "The Incredibles",
+  "year": 2004,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Family",
+   "Action",
+   "Adventure"
+  ],
+  "description": "A retired superhero family is pulled back into action.",
+  "poster": "",
+  "likes": 79
+ },
+ {
+  "id": "the-truman-show",
+  "title": "The Truman Show",
+  "year": 1998,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Sci-Fi"
+  ],
+  "description": "A man discovers his whole life is a television show.",
+  "poster": "",
+  "likes": 78
+ },
+ {
+  "id": "blade-runner",
+  "title": "Blade Runner",
+  "year": 1982,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Sci-Fi",
+   "Thriller",
+   "Drama"
+  ],
+  "description": "A detective hunts escaped androids in a rain-soaked future city.",
+  "poster": "",
+  "likes": 88
+ },
+ {
+  "id": "a-beautiful-mind",
+  "title": "A Beautiful Mind",
+  "year": 2001,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Romance",
+   "Biography"
+  ],
+  "description": "Mathematician John Nash battles schizophrenia.",
+  "poster": "",
+  "likes": 90
+ },
+ {
+  "id": "spider-man",
+  "title": "Spider-Man",
+  "year": 2002,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "description": "A shy student gains spider powers and learns what they cost.",
+  "poster": "",
+  "likes": 59
+ },
+ {
+  "id": "e-t-the-extra-terrestrial",
+  "title": "E.T. the Extra-Terrestrial",
+  "year": 1982,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Family",
+   "Sci-Fi",
+   "Drama"
+  ],
+  "description": "A boy hides a gentle alien who wants to go home.",
+  "poster": "",
+  "likes": 76
+ },
+ {
+  "id": "amelie",
+  "title": "Amelie",
+  "year": 2001,
+  "type": "movie",
+  "language": "French",
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "description": "A shy Parisian waitress secretly improves other people's lives.",
+  "poster": "",
+  "likes": 95
+ },
+ {
+  "id": "home-alone",
+  "title": "Home Alone",
+  "year": 1990,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "description": "A boy left behind at Christmas defends his house from two burglars.",
+  "poster": "",
+  "likes": 28
+ },
+ {
+  "id": "catch-me-if-you-can",
+  "title": "Catch Me If You Can",
+  "year": 2002,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Biography"
+  ],
+  "description": "A teenage con man stays one step ahead of the FBI.",
+  "poster": "",
+  "likes": 74
+ },
+ {
+  "id": "the-bourne-identity",
+  "title": "The Bourne Identity",
+  "year": 2002,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Action",
+   "Thriller",
+   "Mystery"
+  ],
+  "description": "A man with no memory finds out he is a trained assassin.",
+  "poster": "",
+  "likes": 74
+ },
+ {
+  "id": "crouching-tiger-hidden-dragon",
+  "title": "Crouching Tiger, Hidden Dragon",
+  "year": 2000,
+  "type": "movie",
+  "language": "Mandarin",
+  "genres": [
+   "Action",
+   "Drama",
+   "Romance"
+  ],
+  "description": "A stolen sword draws two warriors into a fight with a gifted young woman.",
+  "poster": "",
+  "likes": 69
+ },
+ {
+  "id": "the-shining",
+  "title": "The Shining",
+  "year": 1980,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "description": "A writer loses his mind while looking after an empty hotel in winter.",
+  "poster": "",
+  "likes": 81
+ },
+ {
+  "id": "harry-potter-and-the-sorcerer-s-stone",
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "year": 2001,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Fantasy",
+   "Adventure",
+   "Family"
+  ],
+  "description": "An orphan learns he is a wizard and starts at Hogwarts.",
+  "poster": "",
+  "likes": 58
+ },
+ {
+  "id": "the-departed",
+  "title": "The Departed",
+  "year": 2006,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "description": "A police mole and an undercover cop race to expose each other.",
+  "poster": "",
+  "likes": 90
+ },
+ {
+  "id": "up",
+  "title": "Up",
+  "year": 2009,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Family",
+   "Adventure",
+   "Comedy"
+  ],
+  "description": "A widower ties balloons to his house and flies off with a stowaway scout.",
+  "poster": "",
+  "likes": 70
+ },
+ {
+  "id": "wall-e",
+  "title": "WALL-E",
+  "year": 2008,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Animation",
+   "Family",
+   "Sci-Fi",
+   "Romance"
+  ],
+  "description": "A lonely robot cleaning up Earth falls in love.",
+  "poster": "",
+  "likes": 73
+ },
+ {
+  "id": "casablanca",
+  "title": "Casablanca",
+  "year": 1942,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Romance",
+   "War"
+  ],
+  "description": "A bar owner in wartime Morocco meets the woman who broke his heart.",
+  "poster": "",
+  "likes": 80
+ },
+ {
+  "id": "cast-away",
+  "title": "Cast Away",
+  "year": 2000,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Adventure"
+  ],
+  "description": "A plane crash leaves a man alone on an island for years.",
+  "poster": "",
+  "likes": 47
+ },
+ {
+  "id": "jaws",
+  "title": "Jaws",
+  "year": 1975,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Thriller",
+   "Horror",
+   "Adventure"
+  ],
+  "description": "A police chief hunts a shark that is terrorising a beach town.",
+  "poster": "",
+  "likes": 59
+ },
+ {
+  "id": "the-prestige",
+  "title": "The Prestige",
+  "year": 2006,
+  "type": "movie",
+  "language": "English",
+  "genres": [
+   "Drama",
+   "Mystery",
+   "Thriller"
+  ],
+  "description": "Two magicians destroy each other trying to perfect one trick.",
+  "poster": "",
+  "likes": 58
+ },
+ {
+  "id": "spirited-away",
+  "title": "Spirited Away",
+  "year": 2001,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure",
+   "Family"
+  ],
+  "description": "A girl works in a bathhouse for spirits to save her parents.",
+  "poster": "",
+  "likes": 69
+ },
+ {
+  "id": "your-name",
+  "title": "Your Name",
+  "year": 2016,
+  "type": "anime",
+  "language": "Japanese",
+  "genres": [
+   "Romance",
+   "Drama",
+   "Fantasy"
+  ],
+  "description": "Two teenagers who have never met keep waking up in each other's bodies.",
+  "poster": "",
+  "likes": 2
+ },
+ {
+  "id": "lagaan",
+  "title": "Lagaan",
+  "year": 2001,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Sports",
+   "Musical"
+  ],
+  "description": "Villagers bet their taxes on a cricket match against British officers.",
+  "poster": "",
+  "likes": 3
+ },
+ {
+  "id": "taare-zameen-par",
+  "title": "Taare Zameen Par",
+  "year": 2007,
+  "type": "movie",
+  "language": "Hindi",
+  "genres": [
+   "Drama",
+   "Family"
+  ],
+  "description": "An art teacher sees what everyone else missed in a struggling boy.",
+  "poster": "",
+  "likes": 2
+ }
+]
